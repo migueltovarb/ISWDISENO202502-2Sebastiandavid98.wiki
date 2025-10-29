@@ -7,7 +7,6 @@
 
 ---
 
-## Plataforma de Gestión de Inventario para un Almacén
 
 **Materia:** Diseño de Software  
 **Semestre:** Cuarto  
