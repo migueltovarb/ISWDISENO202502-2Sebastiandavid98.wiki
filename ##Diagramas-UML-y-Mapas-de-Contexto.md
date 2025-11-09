@@ -49,6 +49,7 @@ graph LR
     style Empleado fill:#EAD1DC,stroke:#741B47
     style Proveedor fill:#FFF2CC,stroke:#BF9000
 
+
 ### Diagrama de Clases — Plataforma de Gestión de Inventario
 
 ```mermaid
@@ -103,6 +104,7 @@ classDiagram
     Administrador --> Reporte
     Empleado --> Producto
     Producto --> Proveedor
+
 
 ### Diagrama de Secuencia — Registro de Producto
 
