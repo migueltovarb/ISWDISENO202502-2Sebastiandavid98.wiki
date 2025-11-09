@@ -1,3 +1,4 @@
+```mermaid
 graph TD
     A[Administrador] -->|Gestiona usuarios, proveedores y reportes| S[Plataforma de Inventario]
     E[Empleado] -->|Registra y actualiza entradas/salidas| S
@@ -10,3 +11,4 @@ graph TD
     style A fill:#FCE4D6,stroke:#C65911
     style E fill:#E2EFDA,stroke:#548235
     style P fill:#FFF2CC,stroke:#BF9000
+```
