@@ -1,28 +1,46 @@
-# 1. Introducción
+1. Introducción
+1.1 Propósito
 
-## 1.1 Propósito
-El propósito de este documento es definir y describir los aspectos esenciales del sistema **Plataforma de Gestión de Inventario para un Almacén**, que busca optimizar el control, registro y seguimiento de los productos dentro de un entorno logístico digitalizado.  
-El documento servirá como referencia para el diseño, desarrollo y validación del sistema durante el proceso de implementación del software.
+El propósito de este documento es definir y describir los aspectos esenciales del sistema Plataforma de Gestión de Inventario para un Almacén, cuyo objetivo principal es optimizar el control, registro y seguimiento de productos dentro de un entorno logístico digitalizado.
 
-## 1.2 Convenciones
-- El lenguaje utilizado será técnico y formal.
-- Los diagramas serán representados con **Mermaid** para su visualización dentro del repositorio GitHub.
-- Los requerimientos se identificarán mediante los prefijos **RF** (Requerimiento Funcional) y **RNF** (Requerimiento No Funcional).
-- Las historias de usuario se identificarán con el formato **HU-00X**.
+El sistema permitirá a la empresa conocer en tiempo real la cantidad de productos en stock, gestionar proveedores y generar alertas automáticas cuando ciertos artículos estén por agotarse.
 
-## 1.3 Audiencia prevista
-Este documento está dirigido a:
-- El **equipo de desarrollo**, encargado de implementar la solución.
-- El **profesor de la asignatura Diseño de Software**, quien evalúa la estructura y completitud del documento.
-- Los **interesados del proyecto**, que incluyen el administrador del almacén y los futuros usuarios del sistema.
+Este documento servirá como referencia para el diseño, desarrollo y validación del software durante todo el proceso de implementación.
 
-## 1.4 Alcance
-La **Plataforma de Gestión de Inventario para un Almacén** permitirá:
-- Controlar en tiempo real el stock de productos.
-- Registrar entradas y salidas de mercancía.
-- Administrar proveedores y productos.
-- Generar alertas automáticas por niveles bajos de inventario.
-- Emitir reportes detallados de movimientos y existencias.
+1.2 Convenciones
 
-El alcance incluye el desarrollo del sistema web, con posibilidad de extenderlo a aplicación móvil en futuras versiones.
+Negrita: se utiliza para resaltar conceptos clave.
 
+Cursiva: se usa para señalar términos técnicos o específicos del dominio.
+
+Los títulos están organizados de forma jerárquica para representar la estructura del documento.
+
+El formato sigue las normas del lenguaje Markdown empleado por GitHub Wiki.
+
+1.3 Audiencia prevista
+
+Este documento está dirigido a los siguientes perfiles:
+
+Desarrolladores: encargados del diseño e implementación del sistema.
+
+Analistas de requisitos: responsables de validar la correspondencia entre las necesidades del cliente y las funcionalidades del sistema.
+
+Usuarios finales y administradores del almacén: quienes interactuarán directamente con la plataforma.
+
+Docentes evaluadores: para la revisión del diseño, estructura y documentación del software.
+
+1.4 Alcance
+
+El sistema Plataforma de Gestión de Inventario para un Almacén busca ofrecer una solución integral que permita:
+
+Registrar productos, categorías y proveedores.
+
+Controlar entradas y salidas de inventario en tiempo real.
+
+Generar reportes y estadísticas sobre movimientos de stock.
+
+Emitir alertas automáticas cuando los niveles de inventario estén bajos.
+
+Mejorar la trazabilidad y la eficiencia de la gestión logística.
+
+El alcance del proyecto cubre desde la recolección de requerimientos hasta la validación funcional del sistema, incluyendo el diseño de su arquitectura, base de datos y vistas principales.
