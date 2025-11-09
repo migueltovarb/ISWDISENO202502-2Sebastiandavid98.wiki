@@ -1,1 +1,16 @@
-Welcome to the ISWDISENO202502-2Sebastiandavid98 wiki!
+# ENTREGA MOMENTO III
+
+## Integrante
+
+**Sebastián Darío David**  
+📧 [sebastian.david@campusucc.edu.co](mailto:sebastian.david@campusucc.edu.co)
+
+---
+
+
+**Materia:** Diseño de Software  
+**Semestre:** Cuarto  
+**Programa:** Ingeniería de Software  
+**Universidad Cooperativa de Colombia - Campus Pasto**
+
+---
