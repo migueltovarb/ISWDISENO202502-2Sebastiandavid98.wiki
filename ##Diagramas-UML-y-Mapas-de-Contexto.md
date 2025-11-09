@@ -12,3 +12,92 @@ graph TD
     style E fill:#E2EFDA,stroke:#548235
     style P fill:#FFF2CC,stroke:#BF9000
 ```
+
+
+
+```mermaid
+graph LR
+    Admin((Administrador))
+    Empleado((Empleado))
+    Proveedor((Proveedor))
+    Sistema[(Sistema de Inventario)]
+
+    Admin --> CU1[Registrar productos]
+    Admin --> CU2[Registrar proveedores]
+    Admin --> CU3[Generar reportes]
+
+    Empleado --> CU4[Actualizar inventario]
+    Empleado --> CU5[Consultar stock]
+    Empleado --> CU6[Consultar proveedores]
+
+    Proveedor --> CU7[Entregar productos]
+
+    CU1 --> Sistema
+    CU2 --> Sistema
+    CU3 --> Sistema
+    CU4 --> Sistema
+    CU5 --> Sistema
+    CU6 --> Sistema
+    CU7 --> Sistema
+
+    style Sistema fill:#D9EAF7,stroke:#0B5394,stroke-width:2px
+    style Admin fill:#F4CCCC,stroke:#990000
+    style Empleado fill:#EAD1DC,stroke:#741B47
+    style Proveedor fill:#FFF2CC,stroke:#BF9000
+```
+
+```mermaid
+classDiagram
+    class Producto {
+        +int idProducto
+        +String nombre
+        +String categoria
+        +int cantidad
+        +String proveedor
+        +registrarProducto()
+        +actualizarStock()
+        +consultarProducto()
+    }
+
+    class Proveedor {
+        +int idProveedor
+        +String nombre
+        +String contacto
+        +String email
+        +registrarProveedor()
+        +consultarProveedor()
+    }
+
+    class Usuario {
+        +int idUsuario
+        +String nombre
+        +String rol
+        +String clave
+        +iniciarSesion()
+        +cerrarSesion()
+    }
+
+    class Administrador {
+        +generarReporte()
+    }
+
+    class Empleado {
+        +actualizarInventario()
+    }
+
+    class Reporte {
+        +int idReporte
+        +Date fecha
+        +String tipo
+        +generarPDF()
+        +generarExcel()
+    }
+
+    Usuario <|-- Administrador
+    Usuario <|-- Empleado
+    Administrador --> Reporte
+    Empleado --> Producto
+    Producto --> Proveedor
+```
+
+
