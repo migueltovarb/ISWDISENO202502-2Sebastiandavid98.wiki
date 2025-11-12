@@ -10,7 +10,7 @@ El SGI permitirá a la organización controlar el flujo de productos, usuarios, 
 ### Objetivo General
 Diseñar e implementar un Sistema de Gestión de Inventario (SGI) que permita controlar de manera centralizada el registro, actualización y seguimiento de los productos y movimientos del inventario de la organización.
 
-### Objetivos Específicos
+### 2.1Objetivos Específicos
 - Permitir el registro, edición y eliminación de productos y proveedores.  
 - Automatizar el control de entradas y salidas del inventario.  
 - Generar reportes de existencias, productos críticos y movimientos históricos.  
