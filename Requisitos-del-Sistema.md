@@ -1,4 +1,4 @@
-# 🧩 Requisitos del Sistema
+# Requisitos del Sistema
 
 ## 2. Introducción
 El presente documento describe los **requisitos generales del Sistema de Gestión de Guías de Laboratorio con soporte de Inteligencia Artificial (SGGL-IA)**.  
@@ -10,10 +10,10 @@ Este sistema busca optimizar la administración de guías de laboratorio en ento
 
 ## 2.1 Objetivos del Sistema
 
-### 🎯 Objetivo General
+### Objetivo General
 Desarrollar un sistema web inteligente que permita **gestionar, consultar y evaluar guías de laboratorio** de manera centralizada, eficiente y automatizada, integrando componentes de inteligencia artificial para la asistencia académica.
 
-### ✅ Objetivos Específicos
+### Objetivos Específicos
 - Permitir a los docentes **crear, editar y asignar guías** a los grupos de laboratorio.
 - Facilitar a los estudiantes **consultar, resolver y enviar sus guías** desde la plataforma.
 - Implementar un módulo de **IA asistente** para generar recomendaciones automáticas y resolver dudas.
