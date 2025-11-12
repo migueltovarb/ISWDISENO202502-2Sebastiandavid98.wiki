@@ -18,7 +18,7 @@ Este sistema busca integrar todas las funciones esenciales de la gestión de inv
 
 ---
 
-## 2. Propósito
+## 1.1 Propósito
 El propósito de este proyecto es diseñar e implementar un sistema que permita:
 - Registrar productos, proveedores y categorías.
 - Controlar entradas y salidas del inventario en tiempo real.
@@ -29,7 +29,7 @@ El SGI servirá como base para la administración eficiente de inventarios dentr
 
 ---
 
-## 3. Alcance
+## 1.2 Alcance
 El alcance del proyecto abarca:
 - La definición de requerimientos funcionales y no funcionales.
 - El diseño de casos de uso, historias de usuario y diagramas UML.
@@ -40,7 +40,7 @@ El sistema se enfocará en la gestión de productos y proveedores, sin incluir p
 
 ---
 
-## 4. Objetivos del Proyecto
+## 1.3 Objetivos del Proyecto
 
 ### Objetivo General
 Desarrollar una plataforma de gestión de inventarios que permita controlar, registrar y analizar los movimientos de productos dentro de un almacén, garantizando precisión, trazabilidad y eficiencia.
@@ -55,7 +55,7 @@ Desarrollar una plataforma de gestión de inventarios que permita controlar, reg
 
 ---
 
-## 5. Herramientas Utilizadas
+## 1.4 Herramientas Utilizadas
 - **Visual Paradigm:** para modelado UML.  
 - **GitHub:** para control de versiones y documentación colaborativa.  
 - **Visual Studio Code:** entorno de desarrollo principal.  
@@ -64,7 +64,7 @@ Desarrollar una plataforma de gestión de inventarios que permita controlar, reg
 
 ---
 
-## 6. Conclusión
+## 1.5 Conclusión
 Esta wiki constituye la guía principal del desarrollo del **Sistema de Gestión de Inventario (SGI)**, organizada en secciones que abarcan desde la definición de requerimientos hasta el modelado y la validación del software.
 
 El documento servirá como soporte para la evaluación del proceso de diseño de software en el contexto académico del curso.
