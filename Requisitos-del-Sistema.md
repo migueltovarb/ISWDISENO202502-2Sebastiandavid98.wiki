@@ -1,95 +1,84 @@
-# 2. Requisitos del Sistema
+# Requisitos del Sistema
 
-El presente apartado detalla los **requisitos funcionales y no funcionales** del sistema **Plataforma de Gestión de Inventario para un Almacén**, que servirán como base para su diseño, desarrollo e implementación.  
-Estos requisitos buscan garantizar un funcionamiento eficiente, seguro y escalable del software.
+## 1. Introducción
 
----
+Este documento presenta los requerimientos del Sistema de Gestión de Inventario (SGI), cuyo objetivo es definir las funciones, características y restricciones que debe cumplir el sistema.  
+El SGI permitirá a la organización controlar el flujo de productos, usuarios, proveedores y reportes, con el fin de optimizar la trazabilidad, reducir pérdidas y garantizar la disponibilidad de la información en tiempo real.
 
-## 2.1 Requisitos Funcionales
+## 2. Objetivos del Sistema
 
-Los **requisitos funcionales (RF)** describen las acciones que el sistema debe realizar para cumplir con los objetivos del negocio.
+### Objetivo General
+Diseñar e implementar un Sistema de Gestión de Inventario (SGI) que permita controlar de manera centralizada el registro, actualización y seguimiento de los productos y movimientos del inventario de la organización.
 
-| Código | Descripción | Prioridad | Tipo |
-|:-------:|:-------------|:-----------|:------|
-| **RF-001** | El sistema debe permitir registrar nuevos productos con nombre, código, categoría, cantidad y proveedor. | Alta | Registro |
-| **RF-002** | El sistema debe permitir editar, eliminar y actualizar la información de los productos existentes. | Alta | Gestión |
-| **RF-003** | El sistema debe mostrar en tiempo real el inventario disponible. | Alta | Visualización |
-| **RF-004** | El sistema debe registrar las entradas y salidas de productos del almacén. | Alta | Movimiento |
-| **RF-005** | El sistema debe generar alertas automáticas cuando el stock de un producto esté por debajo del nivel mínimo. | Alta | Notificación |
-| **RF-006** | El sistema debe permitir la gestión de proveedores (agregar, modificar y eliminar). | Media | Administración |
-| **RF-007** | El sistema debe generar reportes de inventario (por fechas, categorías o proveedores). | Media | Reporte |
-| **RF-008** | El sistema debe permitir el acceso mediante autenticación de usuario y contraseña. | Alta | Seguridad |
-| **RF-009** | El sistema debe diferenciar roles de usuario (administrador y empleado). | Media | Roles |
-| **RF-010** | El sistema debe registrar todas las operaciones realizadas para control y trazabilidad. | Media | Auditoría |
-| **RF-011** | El sistema debe permitir establecer niveles mínimos de stock para cada producto. | Media | Configuración |
-| **RF-012** | El sistema debe permitir generar órdenes de compra automáticas cuando el inventario esté bajo. | Media | Automatización |
-| **RF-013** | El sistema debe permitir realizar búsquedas por nombre, código o categoría de producto. | Baja | Consulta |
-| **RF-014** | El sistema debe permitir exportar datos de inventario a archivos PDF o Excel. | Baja | Exportación |
+### Objetivos Específicos
+- Permitir el registro, edición y eliminación de productos y proveedores.  
+- Automatizar el control de entradas y salidas del inventario.  
+- Generar reportes de existencias, productos críticos y movimientos históricos.  
+- Proporcionar un panel de control con métricas clave del inventario.  
+- Mejorar la trazabilidad de las operaciones mediante auditorías internas.
 
----
+## 3. Alcance del Sistema
 
-## 2.2 Requisitos No Funcionales
+El sistema abarcará los módulos de autenticación de usuarios, gestión de productos, control de proveedores, historial de movimientos y generación de reportes.  
+Su uso estará destinado a empleados autorizados de la organización y administradores del sistema.  
 
-Los **requisitos no funcionales (RNF)** establecen las condiciones de calidad, seguridad, rendimiento y mantenibilidad que debe cumplir el sistema.
+El SGI no incluye la gestión de nómina, facturación, ni control financiero. Tampoco contempla integración automática con sistemas externos de contabilidad.
 
-| Código | Descripción | Categoría |
-|:-------:|:-------------|:------------|
-| **RNF-001** | La interfaz debe ser intuitiva y fácil de usar, con menús claros y navegación fluida. | Usabilidad |
-| **RNF-002** | El sistema debe estar disponible el 99 % del tiempo operativo. | Disponibilidad |
-| **RNF-003** | El tiempo de respuesta ante una consulta no debe superar los 3 segundos. | Rendimiento |
-| **RNF-004** | El sistema debe garantizar la integridad y seguridad de los datos almacenados. | Seguridad |
-| **RNF-005** | El diseño debe adaptarse a diferentes tamaños de pantalla (desktop, tablet, móvil). | Portabilidad |
-| **RNF-006** | Las contraseñas deben almacenarse mediante un algoritmo de cifrado seguro. | Seguridad |
-| **RNF-007** | La plataforma debe permitir una fácil ampliación de funcionalidades futuras. | Mantenibilidad |
-| **RNF-008** | El sistema debe ser compatible con navegadores modernos (Chrome, Edge, Firefox). | Compatibilidad |
-| **RNF-009** | Los mensajes de error deben ser claros, indicando al usuario cómo resolver el problema. | Usabilidad |
-| **RNF-010** | La base de datos debe soportar al menos 10,000 registros sin pérdida de rendimiento. | Escalabilidad |
-| **RNF-011** | Toda la comunicación entre el cliente y el servidor debe realizarse bajo protocolo HTTPS. | Seguridad |
-| **RNF-012** | El sistema debe permitir la recuperación de datos en caso de fallo o cierre inesperado. | Fiabilidad |
+## 4. Requerimientos Funcionales (RF)
 
----
+| ID  | Nombre                         | Descripción                                                                                      | Prioridad |
+|-----|---------------------------------|--------------------------------------------------------------------------------------------------|------------|
+| RF1 | Gestión de Usuarios             | El sistema debe permitir registrar, editar y eliminar usuarios con roles definidos.              | Alta       |
+| RF2 | Autenticación y Autorización    | Debe permitir el inicio de sesión seguro y restringir el acceso según el rol del usuario.        | Alta       |
+| RF3 | Registro de Productos           | Permitir agregar nuevos productos con sus atributos (nombre, código, categoría, cantidad, etc.). | Alta       |
+| RF4 | Actualización de Inventario     | Actualizar cantidades de productos cuando se registren entradas o salidas.                      | Alta       |
+| RF5 | Control de Proveedores          | Permitir registrar y gestionar proveedores vinculados al inventario.                             | Media      |
+| RF6 | Generación de Reportes          | Generar reportes de existencias, movimientos y productos críticos.                               | Alta       |
+| RF7 | Notificación de Stock Bajo      | Enviar alertas automáticas cuando un producto alcance el nivel mínimo de inventario.             | Media      |
+| RF8 | Historial de Movimientos        | Registrar todos los cambios de stock con usuario, fecha y tipo de movimiento.                    | Alta       |
+| RF9 | Búsqueda y Filtrado             | Permitir búsquedas rápidas y filtrado por nombre, categoría o proveedor.                         | Media      |
+| RF10| Integración con Módulo de Ventas| Posibilitar el intercambio de datos con el módulo de ventas del sistema.                         | Baja       |
+| RF11| Exportación de Datos            | Exportar inventario o reportes en formato CSV o PDF.                                             | Media      |
+| RF12| Dashboard General               | Mostrar métricas clave (productos, entradas, salidas, stock bajo) en el panel principal.         | Media      |
 
-## 2.3 Escenarios de Calidad
+## 5. Requerimientos No Funcionales (RNF)
 
-Los **escenarios de calidad** evalúan cómo el sistema responde ante situaciones específicas, garantizando el cumplimiento de los RNF.
+| ID   | Descripción                                                                                 | Categoría       | Prioridad |
+|------|---------------------------------------------------------------------------------------------|-----------------|------------|
+| RNF1 | La interfaz debe ser intuitiva, con navegación clara y coherente.                           | Usabilidad      | Alta       |
+| RNF2 | El sistema debe estar disponible el 99% del tiempo.                                         | Disponibilidad  | Alta       |
+| RNF3 | Las operaciones de consulta deben ejecutarse en menos de 3 segundos.                        | Rendimiento     | Media      |
+| RNF4 | Los datos deben almacenarse de forma segura en una base de datos relacional.                | Seguridad       | Alta       |
+| RNF5 | El sistema debe ser escalable para soportar crecimiento en volumen de datos y usuarios.     | Escalabilidad   | Media      |
+| RNF6 | La autenticación debe realizarse mediante cifrado de contraseñas.                           | Seguridad       | Alta       |
+| RNF7 | Debe ser compatible con navegadores modernos (Chrome, Edge, Firefox).                       | Compatibilidad  | Media      |
+| RNF8 | El sistema debe permitir auditorías mediante registros de actividad.                        | Mantenibilidad  | Media      |
+| RNF9 | El sistema debe poder desplegarse en entornos Windows y Linux.                              | Portabilidad    | Baja       |
 
-| Código | Escenario | Descripción | Resultado Esperado |
-|:-------:|:-----------|:-------------|:--------------------|
-| **EC-001** | **Disponibilidad del sistema** | Un usuario intenta acceder durante horas pico. | El sistema mantiene un rendimiento estable y no presenta caídas. |
-| **EC-002** | **Seguridad de autenticación** | Un usuario ingresa credenciales incorrectas tres veces. | El sistema bloquea el acceso temporalmente y muestra mensaje de advertencia. |
-| **EC-003** | **Usabilidad de la interfaz** | Un empleado nuevo utiliza la aplicación por primera vez. | Logra realizar una tarea básica sin ayuda externa. |
-| **EC-004** | **Rendimiento de consulta** | Se consultan más de 1.000 productos simultáneamente. | La respuesta se obtiene en menos de 3 segundos. |
-| **EC-005** | **Recuperación ante fallo** | El sistema se cierra inesperadamente durante una operación. | Al reiniciar, conserva los datos guardados antes del fallo. |
-| **EC-006** | **Compatibilidad multiplataforma** | Se accede al sistema desde distintos navegadores. | La interfaz se adapta correctamente sin errores de visualización. |
-| **EC-007** | **Integridad de datos** | Se interrumpe la conexión durante una actualización. | El sistema evita inconsistencias y notifica el error al usuario. |
-| **EC-008** | **Escalabilidad del sistema** | Se agregan 500 nuevos productos en un solo día. | El sistema mantiene un rendimiento aceptable sin caídas. |
-| **EC-009** | **Alertas automáticas** | Un producto alcanza su nivel mínimo de stock. | El sistema genera una alerta y notificación al administrador. |
-| **EC-010** | **Accesibilidad** | Un usuario accede desde un dispositivo móvil. | El sistema adapta correctamente la interfaz y mantiene la funcionalidad. |
-| **EC-011** | **Mantenibilidad** | Se actualiza el módulo de reportes. | El sistema permite la modificación sin afectar otros módulos. |
+## 6. Escenarios de Calidad
 
----
+| ID | Atributo de Calidad | Escenario | Estímulo | Respuesta Esperada | Medición |
+|----|---------------------|------------|-----------|--------------------|-----------|
+| EC1 | Rendimiento | El usuario realiza una búsqueda en el inventario. | Petición de consulta de producto. | El sistema responde en menos de 3 segundos. | Tiempo de respuesta < 3s |
+| EC2 | Seguridad | Un usuario intenta acceder sin credenciales válidas. | Intento de acceso no autorizado. | El sistema bloquea el acceso y registra el intento. | Registro de auditoría generado |
+| EC3 | Disponibilidad | El servidor principal falla. | Interrupción del servicio. | El sistema se restablece en menos de 1 minuto mediante respaldo. | Tiempo de recuperación < 60s |
+| EC4 | Usabilidad | Un usuario nuevo utiliza el sistema por primera vez. | Interacción inicial con la interfaz. | El usuario puede realizar una operación básica sin ayuda. | Éxito de la tarea ≥ 90% |
+| EC5 | Escalabilidad | Se agregan 1000 nuevos productos simultáneamente. | Inserción masiva de registros. | El sistema mantiene un rendimiento estable. | Variación de respuesta < 10% |
+| EC6 | Mantenibilidad | Se actualiza una función del módulo de reportes. | Modificación del código fuente. | Los demás módulos continúan funcionando correctamente. | Tasa de error = 0 |
 
-## 2.4 Trazabilidad de Requisitos
+## 7. Matriz de Trazabilidad de Requisitos
 
-Cada requisito funcional se relaciona con una o más **historias de usuario** y **casos de uso**, asegurando la trazabilidad a lo largo del ciclo de vida del proyecto.
-
-| Requisito | Historia de Usuario Relacionada | Estado |
-|:-----------|:--------------------------------|:--------|
-| **RF-001** | HU-01: Registrar productos | Aprobado |
-| **RF-002** | HU-01, HU-02 | En desarrollo |
-| **RF-004** | HU-03: Registrar movimientos de inventario | Aprobado |
-| **RF-005** | HU-04: Generar alertas por bajo stock | Aprobado |
-| **RF-006** | HU-05: Gestionar proveedores | Pendiente |
-| **RF-007** | HU-06: Generar reportes de inventario | En revisión |
-| **RF-008** | HU-07: Autenticación de usuarios | Aprobado |
-| **RF-010** | HU-08: Visualizar historial de movimientos | Aprobado |
-
----
-
-## 2.5 Resumen General
-
-El conjunto de requisitos aquí definidos constituye la base para el **diseño estructurado del sistema**, asegurando:
-- Cumplimiento de las necesidades funcionales del almacén.
-- Alta disponibilidad y rendimiento.
-- Facilidad de mantenimiento y expansión.
-- Seguridad de la información en todos los niveles de operación.
+| ID RF | Relación con RNF | Historias de Usuario Asociadas | Casos de Uso Asociados |
+|--------|------------------|-------------------------------|------------------------|
+| RF1 | RNF1, RNF4 | HU1, HU2 | CU1 |
+| RF2 | RNF4, RNF6 | HU2, HU3 | CU2 |
+| RF3 | RNF1, RNF3 | HU4, HU5 | CU3 |
+| RF4 | RNF3, RNF5 | HU5, HU6 | CU4 |
+| RF5 | RNF1, RNF8 | HU7 | CU5 |
+| RF6 | RNF3, RNF7 | HU8 | CU6 |
+| RF7 | RNF3, RNF6 | HU9 | CU7 |
+| RF8 | RNF4, RNF8 | HU10 | CU8 |
+| RF9 | RNF1, RNF3 | HU11 | CU9 |
+| RF10 | RNF5, RNF9 | HU12 | CU10 |
+| RF11 | RNF3, RNF9 | HU13 | CU11 |
+| RF12 | RNF1, RNF3 | HU14 | CU12 |
