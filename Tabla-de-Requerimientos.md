@@ -39,96 +39,21 @@ El SGI permitirá gestionar productos, usuarios, proveedores y reportes de maner
 | RNF009 | Los mensajes de error deben ser claros y orientar al usuario sobre cómo resolverlos.        | Usabilidad      | Baja       |
 | RNF010| Debe existir una copia de seguridad diaria de la base de datos.          
 
-# 1.2 Escenarios de Calidad
-| Escenario | Descripción del Caso                                                       | Resultado Esperado                         |
-|------------|---------------------------------------------------------------------------|--------------------------------------------|
-| EC1        | Un usuario intenta acceder sin credenciales válidas.                      | El sistema bloquea el acceso.              |
-| EC2        | Se interrumpe la conexión durante un registro de producto.                | El sistema guarda los datos parcialmente.  |
-| EC3        | Un producto llega al límite mínimo de stock.                              | Se genera una alerta al administrador.     |
-| EC4        | El sistema recibe una gran cantidad de solicitudes simultáneamente. 
+# 1.2Escenarios de Calidad
 
+Los siguientes escenarios de calidad describen situaciones específicas que validan el cumplimiento de los requisitos no funcionales del Sistema de Gestión de Inventario (SGI).
 
-### 🧠 3️⃣ Escenarios de Calidad
-
-Los escenarios de calidad evalúan cómo el sistema responde ante situaciones específicas, asegurando el cumplimiento de los requisitos no funcionales (RNF).
-
-```mermaid
-classDiagram
-    class EC_001 {
-        Código: EC-001
-        Escenario: Disponibilidad del sistema
-        Descripción: Un usuario intenta acceder durante horas pico.
-        Resultado Esperado: El sistema mantiene un rendimiento estable y no presenta caídas.
-    }
-
-    class EC_002 {
-        Código: EC-002
-        Escenario: Seguridad de autenticación
-        Descripción: Un usuario ingresa credenciales incorrectas tres veces.
-        Resultado Esperado: El sistema bloquea temporalmente el acceso y muestra un mensaje de advertencia.
-    }
-
-    class EC_003 {
-        Código: EC-003
-        Escenario: Usabilidad de la interfaz
-        Descripción: Un empleado nuevo utiliza la aplicación por primera vez.
-        Resultado Esperado: Logra realizar una tarea básica sin ayuda externa.
-    }
-
-    class EC_004 {
-        Código: EC-004
-        Escenario: Rendimiento de consulta
-        Descripción: Se consultan más de 1.000 productos simultáneamente.
-        Resultado Esperado: La respuesta se obtiene en menos de 3 segundos.
-    }
-
-    class EC_005 {
-        Código: EC-005
-        Escenario: Recuperación ante caída
-        Descripción: El sistema se cierra inesperadamente durante una operación.
-        Resultado Esperado: Al reiniciar, conserva los datos guardados antes del fallo.
-    }
-
-    class EC_006 {
-        Código: EC-006
-        Escenario: Compatibilidad multiplataforma
-        Descripción: Se accede al sistema desde distintos navegadores.
-        Resultado Esperado: La interfaz se adapta correctamente sin errores de visualización.
-    }
-
-    class EC_007 {
-        Código: EC-007
-        Escenario: Integridad de datos
-        Descripción: Se interrumpe la conexión durante una actualización.
-        Resultado Esperado: El sistema evita inconsistencias y notifica el error al usuario.
-    }
-
-    class EC_008 {
-        Código: EC-008
-        Escenario: Escalabilidad del sistema
-        Descripción: Se agregan 500 nuevos productos en un solo día.
-        Resultado Esperado: El sistema mantiene un rendimiento aceptable sin caídas.
-    }
-
-    class EC_009 {
-        Código: EC-009
-        Escenario: Alertas automáticas
-        Descripción: Un producto alcanza su nivel mínimo de stock.
-        Resultado Esperado: El sistema genera una alerta y notificación al administrador.
-    }
-
-    class EC_010 {
-        Código: EC-010
-        Escenario: Accesibilidad
-        Descripción: Un usuario accede desde un dispositivo móvil.
-        Resultado Esperado: El sistema adapta correctamente la interfaz y mantiene la funcionalidad.
-    }
-
-    class EC_011 {
-        Código: EC-011
-        Escenario: Mantenibilidad
-        Descripción: Se actualiza el módulo de informes.
-        Resultado Esperado: El sistema permite la modificación sin afectar otros módulos.
-    }
+| ID    | Escenario                         | Descripción                                                                 | Resultado Esperado                                                                 |
+|-------|-----------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| EC1   | Disponibilidad del sistema        | Un usuario accede al sistema durante las horas pico.                         | El sistema mantiene su funcionamiento sin caídas ni ralentizaciones.              |
+| EC2   | Seguridad de autenticación        | Un usuario ingresa credenciales incorrectas tres veces consecutivas.         | Se bloquea temporalmente el acceso y se muestra un mensaje de advertencia.        |
+| EC3   | Usabilidad de la interfaz         | Un empleado nuevo utiliza el sistema por primera vez.                        | Logra realizar tareas básicas sin requerir asistencia externa.                    |
+| EC4   | Rendimiento de consultas          | Se solicitan 1.000 registros de productos de forma simultánea.               | La respuesta se obtiene en menos de 3 segundos.                                   |
+| EC5   | Recuperación ante fallos          | El sistema se cierra inesperadamente durante una operación.                  | Al reiniciar, conserva los datos registrados antes del fallo.                     |
+| EC6   | Compatibilidad multiplataforma    | El sistema se accede desde diferentes navegadores y dispositivos.            | La interfaz se adapta correctamente sin errores de visualización.                 |
+| EC7   | Integridad de datos               | Se interrumpe la conexión durante una actualización de inventario.           | El sistema evita inconsistencias y notifica al usuario.                           |
+| EC8   | Escalabilidad                     | Se agregan 500 nuevos productos en un solo día.                              | El rendimiento del sistema se mantiene estable sin degradarse.                    |
+| EC9   | Alertas automáticas               | Un producto alcanza su nivel mínimo de stock.                                | Se genera una notificación inmediata al administrador.                            |
+| EC10  | Accesibilidad                     | Un usuario accede desde un dispositivo móvil.                                | El sistema adapta la interfaz manteniendo todas las funcionalidades operativas.   |
 
 
