@@ -2,7 +2,7 @@
 
 | ID | Nombre | Enlace al Issue |
 |----|--------|-----------------|
-| HU001 | Registro de Usuarios | [Ver HU001](REPLACE_WITH_ISSUE_URL) |
+| HU001 | Registro de Usuarios |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/3 |[Ver HU001]
 | HU002 | Edición y Eliminación de Usuarios | [Ver HU002](REPLACE_WITH_ISSUE_URL) |
 | HU003 | Registro de Productos | [Ver HU003](REPLACE_WITH_ISSUE_URL) |
 | HU004 | Actualización de Inventario (Entradas/Salidas) | [Ver HU004](REPLACE_WITH_ISSUE_URL) |
