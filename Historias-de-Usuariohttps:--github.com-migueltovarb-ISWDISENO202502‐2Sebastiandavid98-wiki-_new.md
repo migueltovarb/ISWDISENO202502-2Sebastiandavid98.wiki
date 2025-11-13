@@ -6,7 +6,7 @@
 | HU002 | Edición y Eliminación de Usuarios |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/4#issue-3618429487| [Ver HU002]|
 | HU003 | Registro de Productos |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/5#issue-3618431785| [Ver HU003]|
 | HU004 | Actualización de Inventario |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/6#issue-3618432664| [Ver HU004] |
-| HU005 | Control de Niveles Mínimos y Reabastecimiento |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/7#issue-3618433257[Ver HU005]|
+| HU005 | Control de Niveles Mínimos y Reabastecimiento |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/7#issue-3618433257|  [Ver HU005]|
 | HU006 | Gestión de Proveedores |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/8#issue-3618434373| [Ver HU006] |
 | HU007 | Generación de Reportes |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/9#issue-3618434978| [Ver HU007] |
 | HU008 | Alertas y Notificaciones de Stock Bajo |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/10#issue-3618435606| [Ver HU008] |
