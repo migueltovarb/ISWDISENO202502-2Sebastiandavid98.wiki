@@ -1,6 +1,5 @@
 # Sistema de Gestión de Inventario (SGI)
-
-## Universidad Cooperativa de Colombia
+## Universidad Cooperativa de Colombia  
 **Programa:** Ingeniería de Software  
 **Materia:** Diseño de Software  
 **Semestre:** Cuarto  
@@ -10,62 +9,114 @@
 
 ---
 
-## 1. Introducción
-El Sistema de Gestión de Inventario (SGI) es una solución digital diseñada para optimizar el control, registro y seguimiento de productos dentro de un entorno logístico.  
-Su objetivo principal es automatizar procesos de inventario, reducir pérdidas, mejorar la trazabilidad de los movimientos y aumentar la eficiencia operativa en un almacén.
+# 1. Introducción
 
-Este sistema busca integrar todas las funciones esenciales de la gestión de inventario en una sola plataforma centralizada, permitiendo una administración más eficiente, segura y escalable.
+El **Sistema de Gestión de Inventario (SGI)** es una solución digital orientada a optimizar la administración, control y seguimiento de productos dentro de un almacén. Su propósito es automatizar procesos críticos como entradas y salidas, registro de proveedores, monitoreo en tiempo real del stock y generación de alertas cuando un producto se acerca a niveles mínimos.
 
----
-
-## 1.1 Propósito
-El propósito de este proyecto es diseñar e implementar un sistema que permita:
-- Registrar productos, proveedores y categorías.
-- Controlar entradas y salidas del inventario en tiempo real.
-- Generar reportes automáticos y alertas de stock bajo.
-- Proveer una interfaz intuitiva para los usuarios del sistema.
-
-El SGI servirá como base para la administración eficiente de inventarios dentro de pequeñas y medianas empresas, aportando una herramienta práctica y moderna para la gestión logística.
+El SGI centraliza toda la información relevante del inventario, permitiendo una gestión más eficiente, precisa y segura. La plataforma está diseñada para ser escalable, operativa en múltiples dispositivos y ajustada a las necesidades operativas de pequeñas y medianas empresas que requieren un control logístico robusto.
 
 ---
 
-## 1.2 Alcance
-El alcance del proyecto abarca:
-- La definición de requerimientos funcionales y no funcionales.
-- El diseño de casos de uso, historias de usuario y diagramas UML.
-- La creación de una base de datos estructurada para el manejo de la información.
-- El desarrollo de interfaces y validaciones necesarias para el control de inventarios.
+# 1.1 Propósito del Documento
 
-El sistema se enfocará en la gestión de productos y proveedores, sin incluir procesos financieros o de facturación.
+Este documento tiene como propósito describir de manera formal los requisitos del Sistema de Gestión de Inventario (SGI), incluyendo:
 
----
+- Requerimientos funcionales y no funcionales.  
+- Actores involucrados y definición del sistema.  
+- Modelado mediante casos de uso, historias de usuario y diagramas.  
+- Escenarios de calidad y matriz de trazabilidad.  
 
-## 1.3 Objetivos del Proyecto
-
-### Objetivo General
-Desarrollar una plataforma de gestión de inventarios que permita controlar, registrar y analizar los movimientos de productos dentro de un almacén, garantizando precisión, trazabilidad y eficiencia.
-
-### Objetivos Específicos
-1. Diseñar la arquitectura funcional del sistema SGI.  
-2. Definir y documentar los requerimientos del sistema.  
-3. Modelar casos de uso y diagramas UML que representen las interacciones principales.  
-4. Implementar un sistema modular que soporte crecimiento y mantenimiento futuro.  
-5. Validar el desempeño del sistema mediante escenarios de calidad definidos.
-
+El objetivo es establecer una base sólida y verificable para el diseño, construcción y validación del sistema.
 
 ---
 
-## 1.4 Herramientas Utilizadas
-- **Visual Paradigm:** para modelado UML.  
-- **GitHub:** para control de versiones y documentación colaborativa.  
-- **Visual Studio Code:** entorno de desarrollo principal.  
-- **MySQL / PostgreSQL:** base de datos del sistema.  
-- **HTML, CSS, JavaScript, Java / Spring Boot:** tecnologías para la implementación del sistema.
+# 1.2 Propósito del Sistema SGI
+
+El SGI tiene como propósito:
+
+- Registrar productos, proveedores y categorías.  
+- Gestionar entradas y salidas del inventario en tiempo real.  
+- Controlar niveles de stock y generar alertas automáticas.  
+- Emitir reportes de movimientos, estado de inventario y proveedores.  
+- Mantener un control centralizado y seguro de la información del almacén.
+
+El sistema mejora la trazabilidad, reduce pérdidas por desabastecimiento y ofrece una interfaz intuitiva para facilitar las operaciones diarias.
 
 ---
 
-## 1.5 Conclusión
-Esta wiki constituye la guía principal del desarrollo del **Sistema de Gestión de Inventario (SGI)**, organizada en secciones que abarcan desde la definición de requerimientos hasta el modelado y la validación del software.
+# 1.3 Alcance del Sistema
 
-El documento servirá como soporte para la evaluación del proceso de diseño de software en el contexto académico del curso.
+## Funcionalidades incluidas:
 
+- Gestión de productos (registro, actualización, consulta, desactivación).  
+- Gestión de proveedores (alta, baja, edición, búsqueda).  
+- Control de inventario (entradas, salidas, ajustes).  
+- Generación de alertas automáticas por stock bajo.  
+- Reportes descargables sobre inventario y movimientos.  
+- Roles de usuario: Administrador y Operario de Inventario.
+
+## Funcionalidades fuera del alcance:
+
+- Procesos de facturación o contabilidad.  
+- Integración con ERP o sistemas financieros externos.  
+- Logística avanzada (embarques, transporte, GPS).  
+- Automatización física del almacén.
+
+---
+
+# 1.4 Objetivos del Proyecto
+
+##  Objetivo General  
+Desarrollar una plataforma web capaz de gestionar, controlar y analizar el inventario de un almacén, garantizando precisión, eficiencia, disponibilidad de datos y trazabilidad de todos los movimientos de productos.
+
+## Objetivos Específicos
+
+- Diseñar la arquitectura funcional del SGI basada en buenas prácticas.  
+- Documentar todos los requerimientos del sistema.  
+- Modelar diagramas UML representativos: casos de uso, actividad, clases, secuencia.  
+- Construir un sistema modular que pueda ampliarse en futuras versiones.  
+- Probar el sistema mediante escenarios de calidad basados en atributos como seguridad, rendimiento, usabilidad y mantenibilidad.  
+
+---
+
+# 1.5 Definición del Sistema
+
+El SGI es una plataforma web diseñada para:
+
+- Administrar información de productos y proveedores.  
+- Controlar entradas y salidas mediante flujos validados.  
+- Automatizar alertas cuando los niveles de stock bajen del umbral configurado.  
+- Mantener trazabilidad completa de cada movimiento de inventario.  
+- Proveer una interfaz responsive accesible desde cualquier dispositivo.
+
+El sistema operará bajo arquitectura cliente-servidor, con una base de datos relacional y un backend que expone servicios REST.
+
+---
+
+# 1.6 Actores Externos del Sistema
+
+| Actor | Descripción |
+|-------|-------------|
+| **Administrador del Sistema** | Configura productos, proveedores, umbrales de alerta y usuarios. |
+| **Operario de Inventario** | Registra entradas y salidas, consulta inventario y actualiza estados. |
+| **Proveedor** | Recibe órdenes de reposición y proporciona productos al almacén. |
+| **Sistema de Notificaciones** | Envía alertas por correo/SMS cuando un producto está por agotarse. |
+
+---
+
+# 1.7 Supuestos del Sistema
+
+- Se asume que los usuarios cuentan con conocimientos básicos de informática.  
+- Se contará con conexión a internet estable para todas las operaciones del sistema.  
+- Los proveedores están registrados previamente antes de generar órdenes.  
+- Los dispositivos usados (PC, tablet o móvil) incluyen navegadores modernos.
+
+---
+
+# 1.8 Restricciones
+
+- El sistema debe operar únicamente sobre navegadores compatibles: Chrome, Edge, Firefox.  
+- El tiempo de desarrollo debe completarse dentro del semestre académico.  
+- El acceso está basado en roles y autenticación segura.  
+- Las contraseñas deben almacenarse con hash seguro.  
+- El sistema no gestionará transacciones monetarias. 
