@@ -2,7 +2,7 @@
 <img width="1308" height="831" alt="image" src="https://github.com/user-attachments/assets/73e8e9c7-5dea-4b4c-aa49-57fbee95c5d7" />
 
 # Diagrama de Componentes
-<img width="3664" height="723" alt="image" src="https://github.com/user-attachments/assets/e610db29-9bad-465e-be4e-dd0f3865a426" />
+<img width="532" height="848" alt="image" src="https://github.com/user-attachments/assets/996f5957-138c-4890-990a-7fd67b2d7295" />
 
 # Diagrama de Contexto
 <img width="1013" height="535" alt="image" src="https://github.com/user-attachments/assets/981ec692-47a4-4801-9e99-f2d9e0512278" />
