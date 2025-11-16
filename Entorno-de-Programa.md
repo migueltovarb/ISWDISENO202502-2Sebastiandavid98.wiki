@@ -1,5 +1,6 @@
 # Diagrama de Clases 
-<img width="521" height="899" alt="image" src="https://github.com/user-attachments/assets/84338497-678a-4a3e-ba62-1b516d49df8b" />
+<img width="1102" height="755" alt="image" src="https://github.com/user-attachments/assets/43dd1bad-238b-41db-94f8-4f64c311eb74" />
+
 
 # Diagrama de Componentes
 <img width="532" height="848" alt="image" src="https://github.com/user-attachments/assets/996f5957-138c-4890-990a-7fd67b2d7295" />
