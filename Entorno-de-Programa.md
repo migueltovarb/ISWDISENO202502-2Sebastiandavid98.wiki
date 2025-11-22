@@ -6,7 +6,7 @@
 <img width="532" height="848" alt="image" src="https://github.com/user-attachments/assets/996f5957-138c-4890-990a-7fd67b2d7295" />
 
 # Diagrama de Contexto
-<img width="1013" height="535" alt="image" src="https://github.com/user-attachments/assets/981ec692-47a4-4801-9e99-f2d9e0512278" />
+<img width="678" height="484" alt="image" src="https://github.com/user-attachments/assets/f3489620-edbd-4b22-8755-53b1aac1230f" />
 
 # Diagrama de Desarrollo
 <img width="1917" height="659" alt="image" src="https://github.com/user-attachments/assets/804957b2-70dd-4639-854c-26958c6b1fb7" />
