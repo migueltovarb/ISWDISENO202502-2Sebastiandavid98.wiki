@@ -1,9 +1,9 @@
 # Diagrama de Clases 
-<img width="1102" height="755" alt="image" src="https://github.com/user-attachments/assets/43dd1bad-238b-41db-94f8-4f64c311eb74" />
+<img width="850" height="596" alt="image" src="https://github.com/user-attachments/assets/284890cf-b4d7-4e2d-977e-e078061ba2a4" />
 
 
 # Diagrama de Componentes
-<img width="532" height="848" alt="image" src="https://github.com/user-attachments/assets/996f5957-138c-4890-990a-7fd67b2d7295" />
+<img width="734" height="597" alt="image" src="https://github.com/user-attachments/assets/5bd434cc-bda7-4417-a3e7-59f51a1c8623" />
 
 # Diagrama de Contexto
 <img width="678" height="484" alt="image" src="https://github.com/user-attachments/assets/f3489620-edbd-4b22-8755-53b1aac1230f" />
