@@ -1,10 +1,10 @@
-# 📄 2. Requerimientos del Sistema – Plataforma de Gestión de Inventario
+# 2. Requerimientos del Sistema – Plataforma de Gestión de Inventario
 
 ---
 
-# 🟦 2.1 Requerimientos Funcionales (RF)
+#  2.1 Requerimientos Funcionales (RF)
 
-## 🔹 2.1.1 Módulo de Gestión de Productos
+##  2.1.1 Módulo de Gestión de Productos
 
 | ID | Requerimiento | Descripción | Prioridad |
 |----|----------------|-------------|-----------|
@@ -14,8 +14,7 @@
 | **RF-04** | Consultar productos | Permitir búsqueda por nombre, categoría, proveedor o código interno. | Alta |
 
 ---
-
-## 🔹 2.1.2 Módulo de Movimientos de Inventario
+##  2.1.2 Módulo de Movimientos de Inventario
 
 | ID | Requerimiento | Descripción | Prioridad |
 |----|----------------|-------------|-----------|
@@ -27,7 +26,7 @@
 
 ---
 
-## 🔹 2.1.3 Módulo de Proveedores
+##  2.1.3 Módulo de Proveedores
 
 | ID | Requerimiento | Descripción | Prioridad |
 |----|----------------|-------------|-----------|
@@ -37,7 +36,7 @@
 
 ---
 
-## 🔹 2.1.4 Módulo de Usuarios y Roles
+## 2.1.4 Módulo de Usuarios y Roles
 
 | ID | Requerimiento | Descripción | Prioridad |
 |----|----------------|-------------|-----------|
@@ -47,7 +46,7 @@
 
 ---
 
-## 🔹 2.1.5 Módulo de Reportes y Dashboard
+##  2.1.5 Módulo de Reportes y Dashboard
 
 | ID | Requerimiento | Descripción | Prioridad |
 |----|----------------|-------------|-----------|
@@ -57,7 +56,7 @@
 
 ---
 
-# 🟩 2.2 Requerimientos No Funcionales (RNF)
+# 2.2 Requerimientos No Funcionales (RNF)
 
 | ID | Descripción | Categoría | Prioridad |
 |----|-------------|-----------|-----------|
@@ -72,7 +71,7 @@
 
 ---
 
-# 🟨 2.3 Escenarios de Calidad
+# 2.3 Escenarios de Calidad
 
 | ID | Atributo | Situación | Estímulo | Respuesta Esperada | Prioridad |
 |----|-----------|-----------|----------|----------------------|-----------|
