@@ -87,7 +87,7 @@ El sistema contempla:
 
 ---
 
-### ❌ No Incluye (Versión inicial)  
+###  No Incluye (Versión inicial)  
 - Integración con sistemas externos contables o ERP  
 - Reportes avanzados con inteligencia artificial  
 - Soporte multi-almacén  
@@ -95,21 +95,21 @@ El sistema contempla:
 
 ---
 
-## 👥 Beneficiarios  
+##  Beneficiarios  
 
-### 👨‍💼 Administrador  
+###  Administrador  
 - Gestión completa de usuarios  
 - Acceso total al sistema
 
-### 📦 Encargado de Inventario  
+###  Encargado de Inventario  
 - Manejo de productos, proveedores y movimientos
 
-### 👀 Consultor / Visualizador  
+### Consultor / Visualizador  
 - Solo consulta de inventario y reportes
 
 ---
 
-## 🛠️ Tecnologías Utilizadas  
+## Tecnologías Utilizadas  
 
 ### Backend  
 - **Java 17**  
@@ -126,7 +126,7 @@ El sistema contempla:
 - GitHub  
 ---
 
-## ⚠️ Restricciones  
+## Restricciones  
 - El proyecto se desarrollará en un entorno académico con un servidor de pruebas.  
 - La versión inicial está pensada para un solo almacén.  
 - No se contempla alta concurrencia ni transacciones distribuidas.  
