@@ -12,4 +12,4 @@
 <img width="1917" height="659" alt="image" src="https://github.com/user-attachments/assets/804957b2-70dd-4639-854c-26958c6b1fb7" />
 
 # Diagrama de Despliegue
-<img width="1518" height="577" alt="image" src="https://github.com/user-attachments/assets/2a6a38d0-eddb-4e5a-b581-e2f7a608e472" />
+<img width="1007" height="419" alt="image" src="https://github.com/user-attachments/assets/9c9ad3fb-256d-4475-87f1-60ecbaf7b59b" />
