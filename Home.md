@@ -1,4 +1,5 @@
-# Sistema de Gestión de Inventario (SGI)
+# Sistema de Gestión de Inventario 
+
 ## Universidad Cooperativa de Colombia  
 **Programa:** Ingeniería de Software  
 **Materia:** Diseño de Software  
