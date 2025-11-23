@@ -12,9 +12,10 @@
 | HU008 | Alertas y Notificaciones de Stock Bajo |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/10#issue-3618435606| [Ver HU008] |
 | HU009 | Historial de Movimientos y Auditoría |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/11#issue-3618436727| [Ver HU009] |
 | HU010 | Búsqueda y Filtrado Avanzado |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/12#issue-3618437151| [Ver HU010] |
-| HU011 | Dashboard General |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/13#issue-3618438145| [Ver HU011] |
-| HU012 | Exportación e Importación de Datos |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/15#issue-3618527016| [Ver HU012] |
-| HU013 | Integración con Módulo de Ventas / API |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/16#issue-3618527932| [Ver HU013] |
+| HU011 | Exportación de Datos |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/13#issue-3618438145| [Ver HU011] |
+| HU012 | Dashboard General |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/15#issue-3618527016| [Ver HU012] |
+| HU013 | Auditoría del Sistema/ API |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/16#issue-3618527932| [Ver HU013] |
+| HU014 | Auditoría del Sistema/ API |https://github.com/migueltovarb/ISWDISENO202502-2Sebastiandavid98/issues/15| [Ver HU014] |
 
 
 ---
