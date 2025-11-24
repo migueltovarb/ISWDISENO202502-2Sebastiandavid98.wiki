@@ -8,7 +8,8 @@
 <img width="1259" height="689" alt="image" src="https://github.com/user-attachments/assets/83d6aef5-697e-44f9-a7d3-4787bc932c47" />
 
 # Diagrama de Desarrollo
-<img width="605" height="548" alt="image" src="https://github.com/user-attachments/assets/089b95f8-1b0e-4041-b1c9-50268e334ad0" />
+<img width="1620" height="616" alt="image" src="https://github.com/user-attachments/assets/f9ccb848-5ee9-41c0-aa17-9a881c5a2665" />
+
 
 # Diagrama de Despliegue
 <img width="1337" height="822" alt="image" src="https://github.com/user-attachments/assets/228a2c35-b078-4e0c-9c5d-a6d928c0b8b8" />
